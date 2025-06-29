@@ -1,0 +1,320 @@
+[
+  {
+    "id": 1,
+    "name": "Laptop Pro",
+    "category": "Electronics",
+    "price": 2499
+  },
+  {
+    "id": 2,
+    "name": "Noise Cancelling Headphones",
+    "category": "Electronics",
+    "price": 399
+  },
+  {
+    "id": 3,
+    "name": "Ultra‑Wide Monitor",
+    "category": "Electronics",
+    "price": 999
+  },
+  {
+    "id": 4,
+    "name": "Ergonomic Chair",
+    "category": "Furniture",
+    "price": 799
+  },
+  {
+    "id": 5,
+    "name": "Standing Desk",
+    "category": "Furniture",
+    "price": 1199
+  },
+  {
+    "name": "Wireless Mouse",
+    "category": "Electronics",
+    "price": 49.99,
+    "id": 1751124218385
+  },
+  {
+    "name": "Awesom example!",
+    "category": "Sports",
+    "price": 34.55,
+    "id": 1751137578809
+  },
+  {
+    "id": 6,
+    "name": "Gaming Keyboard",
+    "category": "Electronics",
+    "price": 159
+  },
+  {
+    "id": 7,
+    "name": "Coffee Table",
+    "category": "Furniture",
+    "price": 399
+  },
+  {
+    "id": 8,
+    "name": "Running Shoes",
+    "category": "Sports",
+    "price": 129
+  },
+  {
+    "id": 9,
+    "name": "Smartphone",
+    "category": "Electronics",
+    "price": 899
+  },
+  {
+    "id": 10,
+    "name": "Office Lamp",
+    "category": "Furniture",
+    "price": 89
+  },
+  {
+    "id": 11,
+    "name": "Yoga Mat",
+    "category": "Sports",
+    "price": 45
+  },
+  {
+    "id": 12,
+    "name": "Tablet",
+    "category": "Electronics",
+    "price": 599
+  },
+  {
+    "id": 13,
+    "name": "Bookshelf",
+    "category": "Furniture",
+    "price": 249
+  },
+  {
+    "id": 14,
+    "name": "Tennis Racket",
+    "category": "Sports",
+    "price": 199
+  },
+  {
+    "id": 15,
+    "name": "Smartwatch",
+    "category": "Electronics",
+    "price": 349
+  },
+  {
+    "id": 16,
+    "name": "Dining Table",
+    "category": "Furniture",
+    "price": 899
+  },
+  {
+    "id": 17,
+    "name": "Basketball",
+    "category": "Sports",
+    "price": 25
+  },
+  {
+    "id": 18,
+    "name": "Wireless Earbuds",
+    "category": "Electronics",
+    "price": 199
+  },
+  {
+    "id": 19,
+    "name": "Wardrobe",
+    "category": "Furniture",
+    "price": 699
+  },
+  {
+    "id": 20,
+    "name": "Fitness Tracker",
+    "category": "Sports",
+    "price": 149
+  },
+  {
+    "id": 21,
+    "name": "4K TV",
+    "category": "Electronics",
+    "price": 1299
+  },
+  {
+    "id": 22,
+    "name": "Sofa",
+    "category": "Furniture",
+    "price": 1199
+  },
+  {
+    "id": 23,
+    "name": "Golf Clubs Set",
+    "category": "Sports",
+    "price": 899
+  },
+  {
+    "id": 24,
+    "name": "Gaming Console",
+    "category": "Electronics",
+    "price": 499
+  },
+  {
+    "id": 25,
+    "name": "Night Stand",
+    "category": "Furniture",
+    "price": 179
+  },
+  {
+    "id": 26,
+    "name": "Bicycle",
+    "category": "Sports",
+    "price": 649
+  },
+  {
+    "id": 27,
+    "name": "Bluetooth Speaker",
+    "category": "Electronics",
+    "price": 89
+  },
+  {
+    "id": 28,
+    "name": "Mattress",
+    "category": "Furniture",
+    "price": 899
+  },
+  {
+    "id": 29,
+    "name": "Swimming Goggles",
+    "category": "Sports",
+    "price": 29
+  },
+  {
+    "id": 30,
+    "name": "Digital Camera",
+    "category": "Electronics",
+    "price": 1199
+  },
+  {
+    "id": 31,
+    "name": "Bar Stool",
+    "category": "Furniture",
+    "price": 129
+  },
+  {
+    "id": 32,
+    "name": "Dumbbells Set",
+    "category": "Sports",
+    "price": 199
+  },
+  {
+    "id": 33,
+    "name": "Laptop Stand",
+    "category": "Electronics",
+    "price": 79
+  },
+  {
+    "id": 34,
+    "name": "Recliner Chair",
+    "category": "Furniture",
+    "price": 599
+  },
+  {
+    "id": 35,
+    "name": "Soccer Ball",
+    "category": "Sports",
+    "price": 35
+  },
+  {
+    "id": 36,
+    "name": "Printer",
+    "category": "Electronics",
+    "price": 299
+  },
+  {
+    "id": 37,
+    "name": "Dresser",
+    "category": "Furniture",
+    "price": 549
+  },
+  {
+    "id": 38,
+    "name": "Treadmill",
+    "category": "Sports",
+    "price": 1599
+  },
+  {
+    "id": 39,
+    "name": "Router",
+    "category": "Electronics",
+    "price": 149
+  },
+  {
+    "id": 40,
+    "name": "Ottoman",
+    "category": "Furniture",
+    "price": 199
+  },
+  {
+    "id": 41,
+    "name": "Skateboard",
+    "category": "Sports",
+    "price": 89
+  },
+  {
+    "id": 42,
+    "name": "External Hard Drive",
+    "category": "Electronics",
+    "price": 199
+  },
+  {
+    "id": 43,
+    "name": "Dining Chairs Set",
+    "category": "Furniture",
+    "price": 399
+  },
+  {
+    "id": 44,
+    "name": "Resistance Bands",
+    "category": "Sports",
+    "price": 25
+  },
+  {
+    "id": 45,
+    "name": "VR Headset",
+    "category": "Electronics",
+    "price": 399
+  },
+  {
+    "id": 46,
+    "name": "Mirror",
+    "category": "Furniture",
+    "price": 149
+  },
+  {
+    "id": 47,
+    "name": "Baseball Glove",
+    "category": "Sports",
+    "price": 79
+  },
+  {
+    "id": 48,
+    "name": "Power Bank",
+    "category": "Electronics",
+    "price": 49
+  },
+  {
+    "id": 49,
+    "name": "Bean Bag",
+    "category": "Furniture",
+    "price": 89
+  },
+  {
+    "id": 50,
+    "name": "Pool Table",
+    "category": "Sports",
+    "price": 2199
+  },
+  {
+    "name": "Confia familia",
+    "category": "Kitchen",
+    "price": 2342,
+    "id": 1751143480032
+  }
+]
